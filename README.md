@@ -1,5 +1,5 @@
 # assignment1-student-management
-Assignment 1: Object-Oriented Student Management System
+Completed by Dalida Ibrayeva, student of ST-2607
 # Assignment 1: Object-Oriented Student Management System
 
 ## Project Overview
