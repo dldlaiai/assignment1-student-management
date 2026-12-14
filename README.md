@@ -5,7 +5,7 @@ Assignment 1: Object-Oriented Student Management System
 ## Project Overview
 This project is a Java-based **Student Management System** developed to demonstrate core Object-Oriented Programming (OOP) principles. The program models students and academic courses, manages student records (GPA, earned credits, honors status), and performs analytical operations across arrays of objects.
 
-It integrates foundational Java concepts—such as primitive data types, arrays, loops, and conditional statements—with OOP paradigms including **encapsulation**, **data hiding**, **constructors**, and **composition** (`Course` containing an array of `Student` objects).
+It integrates foundational Java concepts-such as primitive data types, arrays, loops, and conditional statements with OOP paradigms including **encapsulation**, **data hiding**, **constructors**, and **composition** (`Course` containing an array of `Student` objects).
 
 ## Class Descriptions
 ### 1. `Student` Class
