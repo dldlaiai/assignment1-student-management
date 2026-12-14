@@ -37,9 +37,9 @@ java Main
 ```
 
 ## Screenshots
-![Program Output](docs/screenshots/123.jpg)
+![Program Output](docs/screenshots/output.png)
 
 ## Reflection Section
 Through this assignment, I learned how to structure a multi-class Java application using proper encapsulation and composition. Working with arrays of objects required careful handling of `null` references and index boundaries, which reinforced the importance of defensive programming and input validation inside setters and helper methods.
 
-The main challenge was ensuring that array calculations in both `Course` and `Main` safely skipped uninitialized slots without throwing a `NullPointerException`. Applying OOP principles made the code much cleaner and easier to maintain—keeping validation logic inside `Student` prevented invalid data from propagating into course-level statistics.
+The main challenge was ensuring that array calculations in both `Course` and `Main` safely skipped uninitialized slots without throwing a `NullPointerException`. Applying OOP principles made the code much cleaner and easier to maintain-keeping validation logic inside `Student` prevented invalid data from propagating into course-level statistics.
